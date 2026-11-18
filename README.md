@@ -55,7 +55,7 @@ This suggests that the current budget mix is not aligned with observed revenue e
 - Our Search campaigns lead overall performance with an **8.20x ROAS and a $20.23 CPA**. This efficiency is driven on the front end by stronger ad engagement **(5.73% CTR)** and lower traffic costs **($0.99 CPC)**.
 - Interestingly, our Display campaigns are remarkably efficient at converting traffic, boasting a slightly higher conversion rate **(4.97% CVR)** than Search. However, because *Display traffic costs slightly more ($1.06 CPC)*, its final **CPA lands at $21.29**, yielding a still-elite **8.01x ROAS**.
 
-**Key Takeaway:** TikTok Search Ads secure a slight edge in profitability **(8.20x ROAS)** thanks to cheaper front-end traffic **($0.99 CPC) and $20.23 customer acquisition cost**. Display campaigns follow closely with **8.01x ROAS, 1.01 CPC, and 4.97% conversion rate** which keeps both channels running at a near-identical profitability.
+**Key Takeaway:** TikTok Search Ads secure a slight edge in profitability **(8.20x ROAS)** thanks to cheaper front-end traffic **($0.99 CPC) and $20.23 customer acquisition cost**. Display campaigns follow closely with **8.01x ROAS, 1.01 CPC, and 4.97% conversion rate** which keeps both channels running at a near-identical profitability. However, the recommendation should be validated with a budget-shift test.
 
 ## Entire Efficiency-to-Volume Analysis
 
