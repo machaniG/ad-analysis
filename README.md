@@ -12,7 +12,7 @@ This project utilizes SQL and Tableau to answer the key digital marketing questi
 - Google is the largest contributor to revenue, but its share of revenue is substantially lower than its share of advertising spend. Google receives 57.2% of total spend but generates 40.7% of revenue, a 16.5 percentage-point gap.
 - TikTok shows the opposite pattern: it receives 23.9% of spend while generating 37.3% of revenue. Meta also generates a larger share of revenue than its share of spend.
 - This suggests that the current budget mix is not aligned with observed revenue efficiency across platforms and warrants further investigation into whether budget allocation should be adjusted.
-- Additionally, TikTok Search Ads secure a slight edge in profitability (8.20x ROAS) thanks to cheaper front-end traffic ($0.99 CPC) and $20.23 customer acquisition cost. Display’s exceptional 4.97% higher conversion rate keeps both channels running at a near-identical, elite tier of profitability. We should invest more on TikTok Search and Display ads for better returns
+- Additionally, TikTok Search Ads secure a slight edge in profitability (8.12x ROAS) thanks to cheaper front-end traffic ($0.99 CPC) and $20.23 customer acquisition cost. Display campaigns follow closely with 8.01x ROAS, 1.01 CPC, and 4.97% conversion rate which keeps both channels running at a near-identical profitability. However, the recommendation should be validated with a budget-shift test.
 
 ---
 
@@ -22,7 +22,8 @@ I developed a fully interactive dashboard in Tableau to enable real-time marketi
 **How is our advertising performance changing over time, and are changes in spending translating into changes in revenue efficiency?**
 
 
-<img width="2730" height="1918" alt="image" src="https://github.com/user-attachments/assets/e6c1068b-867c-49f4-a91d-145204500e69" />
+<img width="2730" height="1918" alt="image" src="https://github.com/user-attachments/assets/de234bab-2cdf-4c6e-a3c4-75ecbdfa1ab2" />
+
 
 [Explore the dashboard here](https://public.tableau.com/app/profile/fridah.machani/viz/AdvertisingInvestmentandReturnOverTime/Dashboard1#1)   
 
@@ -45,17 +46,17 @@ This suggests that the current budget mix is not aligned with observed revenue e
 
 | Metric |	Search Campaigns |	Display Campaigns |	Performance Winner |
 | :--- | :---: | :---: | :------- |
-| ROAS | 8.20x	| 8.01x	| Search (+2.4%) |
+| ROAS | 8.12x	| 8.01x	| Search (+1.4%) |
 | CPA |	20.23 | 21.29 | Search (5% cheaper) |
 | CPC |	0.99 | 1.06	| Search (7% cheaper) |
 | Conversion Rate (CVR) |	0.0492 | 0.0497	| Display (+1% efficient) |
 | CTR |	0.0573 | 0.054 | Search (+6% engaging) |
 
 
-- Our Search campaigns lead overall performance with an **8.20x ROAS and a $20.23 CPA**. This efficiency is driven on the front end by stronger ad engagement **(5.73% CTR)** and lower traffic costs **($0.99 CPC)**.
+- Our Search campaigns lead overall performance with an **8.12x ROAS and a $20.23 CPA**. This efficiency is driven on the front end by stronger ad engagement **(5.73% CTR)** and lower traffic costs **($0.99 CPC)**.
 - Interestingly, our Display campaigns are remarkably efficient at converting traffic, boasting a slightly higher conversion rate **(4.97% CVR)** than Search. However, because *Display traffic costs slightly more ($1.06 CPC)*, its final **CPA lands at $21.29**, yielding a still-elite **8.01x ROAS**.
 
-**Key Takeaway:** TikTok Search Ads secure a slight edge in profitability **(8.20x ROAS)** thanks to cheaper front-end traffic **($0.99 CPC) and $20.23 customer acquisition cost**. Display campaigns follow closely with **8.01x ROAS, 1.01 CPC, and 4.97% conversion rate** which keeps both channels running at a near-identical profitability. However, the recommendation should be validated with a budget-shift test.
+**Key Takeaway:** TikTok Search Ads secure a slight edge in profitability **(8.12x ROAS)** thanks to cheaper front-end traffic **($0.99 CPC) and $20.23 customer acquisition cost**. Display campaigns follow closely with **8.01x ROAS, 1.01 CPC, and 4.97% conversion rate** which keeps both channels running at a near-identical profitability. However, the recommendation should be validated with a budget-shift test.
 
 ## Entire Efficiency-to-Volume Analysis
 
